@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+.vscode/
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+
+# React
+build/
+.cache/
+
+# Models and large files
+*.pth
+*.pt
+*.h5
+*.pkl
+*.pickle
+models/
+weights/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local

@@ -1,0 +1,169 @@
+.prediction-result {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 25px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-header {
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.result-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.info-message {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  color: #1565c0;
+  font-size: 0.9rem;
+}
+
+.info-message p {
+  margin: 0;
+}
+
+.fruit-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.fruit-emoji {
+  font-size: 4rem;
+  margin-bottom: 10px;
+}
+
+.fruit-type {
+  margin: 10px 0;
+  color: #333;
+  font-size: 1.8rem;
+  text-transform: capitalize;
+}
+
+.confidence {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  color: #666;
+  font-weight: 500;
+}
+
+.confidence-value {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.probabilities {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.probabilities h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.probability-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.probability-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fruit-name {
+  min-width: 100px;
+  text-align: left;
+  color: #666;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.probability-bar-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  overflow: hidden;
+  height: 28px;
+  padding: 0 10px;
+}
+
+.probability-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  min-width: 2px;
+}
+
+.probability-value {
+  min-width: 50px;
+  text-align: right;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .prediction-result {
+    padding: 15px;
+  }
+
+  .fruit-card {
+    padding: 15px;
+  }
+
+  .fruit-emoji {
+    font-size: 3rem;
+  }
+
+  .fruit-type {
+    font-size: 1.5rem;
+  }
+
+  .fruit-name {
+    min-width: 80px;
+  }
+}
